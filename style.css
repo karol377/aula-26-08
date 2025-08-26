@@ -1,0 +1,27 @@
+/* .container { 
+   background-color: rgb(223, 248, 248);
+}
+
+.container-fluid{
+    background-color: rgb(250, 198, 255);
+}
+
+.container-sm{
+    background-color: rgb(245, 198, 206);
+}
+
+.container-md{
+    background-color: rgb(227, 245, 198);
+}
+
+.container-lg{
+    background-color: rgb(245, 242, 198);
+}
+
+.container-xl{
+    background-color: rgb(198, 245, 239);
+}
+
+.container-xxl{
+    background-color: rgb(207, 198, 245);
+}
